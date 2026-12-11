@@ -1,0 +1,38 @@
+{
+  "schema": "humancentrichealth.emf-chromophore-fit/v4",
+  "slug": "thyroid_larynx",
+  "tissue_profile": "digestive",
+  "surface_rgba_textures_stored": 0,
+  "emf_field_kind": "0x0100",
+  "spectral_domain_nm": [
+    380.0,
+    780.0
+  ],
+  "observed_d65_reference_stats": {
+    "mean_srgb_for_jakob_uplift_only": [
+      0.6092,
+      0.4689,
+      0.4266
+    ],
+    "p10_srgb": [
+      0.3765,
+      0.1922,
+      0.1686
+    ],
+    "p90_srgb": [
+      0.8196,
+      0.7647,
+      0.7098
+    ]
+  },
+  "chromophore_volume_fractions": {
+    "oxyhemoglobin_fraction": 0.2664,
+    "deoxyhemoglobin_fraction": 0.0568,
+    "bilirubin_biliverdin_fraction": 0.0,
+    "hydroxyapatite_mineral_fraction": 0.0523,
+    "melanin_lipofuscin_fraction": 0.1368,
+    "water_collagen_scattering_fraction": 0.458
+  },
+  "optical_ior": 1.385,
+  "subsurface_mean_free_path_mm": 2.4
+}
